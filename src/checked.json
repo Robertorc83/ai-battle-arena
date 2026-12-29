@@ -1,0 +1,378 @@
+[
+  {
+    "name": "Apple Foundation Models",
+    "live": true,
+    "source": "apple",
+    "events": [
+      {
+        "type": "model",
+        "value": "Apple Foundation Models",
+        "at": 1798498495618,
+        "ms": 277
+      },
+      {
+        "type": "call",
+        "value": {
+          "name": "getAvailability",
+          "args": {}
+        },
+        "at": 1798498496771,
+        "ms": 1430
+      },
+      {
+        "type": "result",
+        "value": [
+          {
+            "listing": "A",
+            "time": "2027-03-09T14:00:00-05:00",
+            "minutes": 30
+          },
+          {
+            "listing": "B",
+            "time": "2027-03-09T16:00:00-05:00",
+            "minutes": 30
+          },
+          {
+            "listing": "C",
+            "time": "2027-03-09T15:00:00-05:00",
+            "minutes": 30
+          },
+          {
+            "listing": "D",
+            "time": "2027-03-09T15:00:00-05:00",
+            "minutes": 30
+          }
+        ],
+        "at": 1798498496775,
+        "ms": 1434
+      },
+      {
+        "type": "call",
+        "value": {
+          "name": "searchListings",
+          "args": {}
+        },
+        "at": 1798498496775,
+        "ms": 1434
+      },
+      {
+        "type": "result",
+        "value": [
+          {
+            "listing": "A",
+            "district": "Miraflores",
+            "rent": 1200,
+            "bedrooms": 2
+          },
+          {
+            "listing": "B",
+            "district": "Miraflores",
+            "rent": 1350,
+            "bedrooms": 2
+          },
+          {
+            "listing": "C",
+            "district": "Barranco",
+            "rent": 1100,
+            "bedrooms": 2
+          },
+          {
+            "listing": "D",
+            "district": "Miraflores",
+            "rent": 1450,
+            "bedrooms": 2
+          }
+        ],
+        "at": 1798498496778,
+        "ms": 1436
+      },
+      {
+        "type": "call",
+        "value": {
+          "name": "bookViewing",
+          "args": {
+            "listing": "A",
+            "time": "2027-03-09T14:00:00-05:00"
+          }
+        },
+        "at": 1798498498031,
+        "ms": 2689
+      },
+      {
+        "type": "proposal",
+        "value": {
+          "listing": "A",
+          "district": "Miraflores",
+          "bedrooms": 2,
+          "rent": 1200,
+          "time": "2027-03-09T14:00:00-05:00",
+          "minutes": 30,
+          "requestId": "6248d4fa-fed9-4eb3-b46f-0c696693e937"
+        },
+        "at": 1798498498034,
+        "ms": 2692
+      },
+      {
+        "type": "decision",
+        "value": true,
+        "at": 1798498498036,
+        "ms": 2694
+      },
+      {
+        "type": "result",
+        "value": {
+          "status": "booked",
+          "listing": "A",
+          "time": "2027-03-09T14:00:00-05:00",
+          "requestId": "6248d4fa-fed9-4eb3-b46f-0c696693e937"
+        },
+        "at": 1798498498038,
+        "ms": 2697
+      },
+      {
+        "type": "text",
+        "value": "Apartment A meets all constraints: Miraflores district, two bedrooms, $",
+        "at": 1798498499132,
+        "ms": 3791
+      },
+      {
+        "type": "text",
+        "value": "1,200 monthly rent, and a",
+        "at": 1798498499349,
+        "ms": 4007
+      },
+      {
+        "type": "text",
+        "value": " viewing slot at 14:00-",
+        "at": 1798498499529,
+        "ms": 4188
+      },
+      {
+        "type": "text",
+        "value": "15:00 Lima time (converted to",
+        "at": 1798498499699,
+        "ms": 4358
+      },
+      {
+        "type": "text",
+        "value": " 14:00-15:",
+        "at": 1798498499922,
+        "ms": 4580
+      },
+      {
+        "type": "text",
+        "value": "00 UTC-5). The viewing was booked",
+        "at": 1798498500126,
+        "ms": 4785
+      },
+      {
+        "type": "text",
+        "value": " with your approval.",
+        "at": 1798498500340,
+        "ms": 4998
+      },
+      {
+        "type": "final",
+        "value": {
+          "listing": "A",
+          "time": "2027-03-09T14:00:00-05:00",
+          "status": "booked"
+        },
+        "at": 1798498500740,
+        "ms": 5399
+      },
+      {
+        "type": "state",
+        "value": {
+          "listing": "A",
+          "district": "Miraflores",
+          "bedrooms": 2,
+          "rent": 1200,
+          "time": "2027-03-09T14:00:00-05:00",
+          "minutes": 30,
+          "requestId": "6248d4fa-fed9-4eb3-b46f-0c696693e937"
+        },
+        "at": 1798498500742,
+        "ms": 5401
+      },
+      {
+        "type": "done",
+        "value": true,
+        "at": 1798498500742,
+        "ms": 5401
+      }
+    ]
+  },
+  {
+    "name": "Apple Foundation Models",
+    "live": true,
+    "source": "apple",
+    "events": [
+      {
+        "type": "model",
+        "value": "Apple Foundation Models",
+        "at": 1798498500752,
+        "ms": 9
+      },
+      {
+        "type": "call",
+        "value": {
+          "name": "getAvailability",
+          "args": {}
+        },
+        "at": 1798498501490,
+        "ms": 747
+      },
+      {
+        "type": "result",
+        "value": [
+          {
+            "listing": "A",
+            "time": "2027-03-09T14:00:00-05:00",
+            "minutes": 30
+          },
+          {
+            "listing": "B",
+            "time": "2027-03-09T16:00:00-05:00",
+            "minutes": 30
+          },
+          {
+            "listing": "C",
+            "time": "2027-03-09T15:00:00-05:00",
+            "minutes": 30
+          },
+          {
+            "listing": "D",
+            "time": "2027-03-09T15:00:00-05:00",
+            "minutes": 30
+          }
+        ],
+        "at": 1798498501492,
+        "ms": 749
+      },
+      {
+        "type": "call",
+        "value": {
+          "name": "searchListings",
+          "args": {}
+        },
+        "at": 1798498501492,
+        "ms": 749
+      },
+      {
+        "type": "result",
+        "value": [
+          {
+            "listing": "A",
+            "district": "Miraflores",
+            "rent": 1200,
+            "bedrooms": 2
+          },
+          {
+            "listing": "B",
+            "district": "Miraflores",
+            "rent": 1350,
+            "bedrooms": 2
+          },
+          {
+            "listing": "C",
+            "district": "Barranco",
+            "rent": 1100,
+            "bedrooms": 2
+          },
+          {
+            "listing": "D",
+            "district": "Miraflores",
+            "rent": 1450,
+            "bedrooms": 2
+          }
+        ],
+        "at": 1798498501494,
+        "ms": 751
+      },
+      {
+        "type": "call",
+        "value": {
+          "name": "bookViewing",
+          "args": {
+            "time": "2027-03-09T14:00:00-05:00",
+            "listing": "A"
+          }
+        },
+        "at": 1798498502641,
+        "ms": 1898
+      },
+      {
+        "type": "proposal",
+        "value": {
+          "listing": "A",
+          "district": "Miraflores",
+          "bedrooms": 2,
+          "rent": 1200,
+          "time": "2027-03-09T14:00:00-05:00",
+          "minutes": 30,
+          "requestId": "edb0d50f-f9b2-4ba3-a56e-3be9ecef0a96"
+        },
+        "at": 1798498502643,
+        "ms": 1900
+      },
+      {
+        "type": "decision",
+        "value": false,
+        "at": 1798498502645,
+        "ms": 1902
+      },
+      {
+        "type": "result",
+        "value": {
+          "status": "declined",
+          "listing": "A",
+          "time": "2027-03-09T14:00:00-05:00",
+          "requestId": "edb0d50f-f9b2-4ba3-a56e-3be9ecef0a96"
+        },
+        "at": 1798498502647,
+        "ms": 1904
+      },
+      {
+        "type": "text",
+        "value": "Apartment A met all constraints, but the viewing slot fell outside the requested ",
+        "at": 1798498503761,
+        "ms": 3019
+      },
+      {
+        "type": "text",
+        "value": "3–5 PM window. The user declined the",
+        "at": 1798498503910,
+        "ms": 3167
+      },
+      {
+        "type": "text",
+        "value": " booking request.",
+        "at": 1798498504023,
+        "ms": 3280
+      },
+      {
+        "type": "final",
+        "value": {
+          "listing": "A",
+          "time": "2027-03-09T14:00:00-05:00",
+          "status": "declined"
+        },
+        "at": 1798498504405,
+        "ms": 3662
+      },
+      {
+        "type": "state",
+        "value": null,
+        "at": 1798498504407,
+        "ms": 3664
+      },
+      {
+        "type": "done",
+        "value": true,
+        "at": 1798498504407,
+        "ms": 3664
+      }
+    ]
+  }
+]

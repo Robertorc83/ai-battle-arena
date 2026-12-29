@@ -1,0 +1,45 @@
+{
+  "name": "ai-battle-arena",
+  "version": "1.0.0",
+  "description": "Compare AI tool use against independently checked booking outcomes.",
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "dev": "tsx server.ts",
+    "build": "tsc --noEmit && vite build",
+    "start": "tsx server.ts --prod",
+    "check": "tsc --noEmit",
+    "test:browser": "node tests/browser.mjs && node tests/wallet.mjs",
+    "compile:apple": "mkdir -p .native && swiftc -parse-as-library native/Showing.swift -o .native/showing",
+    "capture": "npm run compile:apple && tsx capture.ts",
+    "local": "npm run compile:apple && tsx local.ts"
+  },
+  "keywords": [],
+  "author": "Roberto Espinoza",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/inter": "6.0.1",
+    "@fontsource-variable/space-grotesk": "6.0.1",
+    "@tensorpass/aiconnect": "0.1.29",
+    "express": "5.3.0",
+    "lucide-react": "1.96.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tsx": "4.23.16",
+    "zod": "4.6.7"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}

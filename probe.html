@@ -1,0 +1,16 @@
+<!doctype html><title>AI Connect check</title><button>Check wallet</button>
+<pre></pre>
+<script type="module">
+  import { AiConnect } from "@tensorpass/aiconnect";
+  const client = new AiConnect({
+    siteKey: import.meta.env.VITE_TENSORPASS_SITE_KEY,
+  });
+  document.querySelector("button").onclick = async () => {
+    await client.connect();
+    document.querySelector("pre").textContent = JSON.stringify({
+      status: client.state.status,
+      host: client.walletHost,
+      siteKey: Boolean(import.meta.env.VITE_TENSORPASS_SITE_KEY),
+    });
+  };
+</script>
