@@ -6,9 +6,13 @@ Can an AI assistant find the cheapest eligible apartment, wait for permission an
 
 **A 2 PM viewing failed a 3–5 PM request.** The on-device model missed the constraint even when prompted to double-check. When the availability tool accepted time bounds, the same model supplied 15 and 17 and chose the right apartment. Explore six real traces in **Lab**. This small experiment covers one model and one scenario.
 
+**[Watch the 70-second demo](https://raw.githubusercontent.com/Robertorc83/ai-battle-arena/main/docs/arena-demo.mp4)** · Captioned MP4, 4.5 MB
+
+Compare the recorded runs, then follow a fresh on-device run from the approval prompt to the booking receipt in a simulated calendar.
+
 ![Recorded on-device model experiment](docs/lab.png)
 
-[90-second walkthrough](docs/DEMO.md) · [SDK verification and test results](docs/VALIDATION.md) · [Results](docs/results.png) · [Mobile](docs/phone-approval.png)
+[90-second live demo script](docs/DEMO.md) · [SDK verification and test results](docs/VALIDATION.md) · [Results](docs/results.png) · [Mobile](docs/phone-approval.png)
 
 ## Run locally
 
